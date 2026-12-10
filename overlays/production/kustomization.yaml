@@ -7,8 +7,8 @@ resources:
   - config/httproute.yaml
   - sealed-secrets/sealed-secret-app.yaml
   - external-secrets/pg-creds.yaml
+  - external-secrets/dispatch-token.yaml
   - sealed-secrets/sealed-secret-redis.yaml
-  - sealed-secrets/sealed-secret-dispatch-token.yaml
   - sealed-secrets/sealed-secret-seed.yaml
   - jobs/seed-job.yaml
   - jobs/dispatch-prod-deployed.yaml
