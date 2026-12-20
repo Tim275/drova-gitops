@@ -101,6 +101,12 @@ spec:
                 configMapKeyRef:
                   name: app-config
                   key: KAFKA_SASL_MECHANISM
+            - name: KAFKA_REPLICATION_FACTOR
+              valueFrom:
+                configMapKeyRef:
+                  name: app-config
+                  key: KAFKA_REPLICATION_FACTOR
+                  optional: true
             - name: KAFKA_SASL_USERNAME
               value: "drova-kafka-user"
             - name: KAFKA_SASL_PASSWORD
