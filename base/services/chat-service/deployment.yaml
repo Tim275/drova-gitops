@@ -98,9 +98,6 @@ spec:
             timeoutSeconds: 5
           lifecycle:
             preStop:
-              exec:
-                command:
-                  - "/bin/sh"
-                  - "-c"
-                  - sleep 15
+              sleep:
+                seconds: 15
       terminationGracePeriodSeconds: 60
