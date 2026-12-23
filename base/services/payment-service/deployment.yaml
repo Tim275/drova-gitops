@@ -156,11 +156,8 @@ spec:
               readOnly: true
           lifecycle:
             preStop:
-              exec:
-                command:
-                  - "/bin/sh"
-                  - "-c"
-                  - sleep 15
+              sleep:
+                seconds: 15
           startupProbe:
             httpGet:
               path: "/health"
