@@ -52,6 +52,8 @@ spec:
               drop:
                 - ALL
           env:
+            - name: GOMEMLIMIT
+              value: "460MiB" # 90% of the limit
             - name: HTTP_ADDR
               valueFrom:
                 configMapKeyRef:

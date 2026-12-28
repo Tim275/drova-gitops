@@ -10,7 +10,7 @@ spec:
     kind: Deployment
     name: driver-service
   minReplicas: 1
-  maxReplicas: 15
+  maxReplicas: 1 # open offers live in memory
   metrics:
     - type: Resource
       resource:

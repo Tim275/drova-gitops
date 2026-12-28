@@ -74,6 +74,8 @@ spec:
               cpu: 500m
               memory: 512Mi
           env:
+            - name: GOMEMLIMIT
+              value: "460MiB" # 90% of the limit
             - name: KAFKA_BROKERS
               valueFrom:
                 configMapKeyRef:
