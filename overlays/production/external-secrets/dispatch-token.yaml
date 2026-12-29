@@ -1,0 +1,16 @@
+apiVersion: external-secrets.io/v1
+kind: ExternalSecret
+metadata:
+  name: drova-dispatch-token
+spec:
+  refreshInterval: 1h
+  secretStoreRef:
+    name: openbao-tenants
+    kind: ClusterSecretStore
+  target:
+    name: drova-dispatch-token
+  data:
+    - secretKey: GH_TOKEN
+      remoteRef:
+        key: tenants/drova/github-dispatch
+        property: token
